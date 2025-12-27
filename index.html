@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider JS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="cards_container">
+        <div class="cat_card active">
+          <img src="./ressources/cat-1.jpg" alt="cat 1" />
+          <h1>Slide 1</h1>
+          <p>Subtitle</p>
+        </div>
+        <div class="cat_card">
+          <img src="./ressources/cat-2.jpg" alt="cat 2" />
+          <h1>Slide 2</h1>
+          <p>Subtitle</p>
+        </div>
+        <div class="cat_card">
+          <img src="./ressources/cat-3.jpg" alt="cat 3" />
+          <h1>Slide 3</h1>
+          <p>Subtitle</p>
+        </div>
+      </div>
+
+      <div class="chevrons">
+        <button type="button" id="left-btn" data-side="Left">
+          <img src="./ressources/left-chevron.svg" alt="left button" />
+        </button>
+
+        <button type="button" id="right-btn" data-side="Right">
+          <img src="./ressources/right-chevron.svg" alt="right button" />
+        </button>
+      </div>
+
+      <button type="button" class="subscribe">Subscribe now</button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
